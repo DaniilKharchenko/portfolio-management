@@ -53,10 +53,13 @@ Average response time: 4 ms
 
 
 ## Screenshots
-![Postman Test ](screenshots/postman_results.png)!
-[Tr and structure ](screenshots/Снимок экрана 2026-12-23 090957.png)
-![](screenshots/Снимок экрана 2026-12-23 091819.png)  
-[](screenshots/Снимок экрана 2026-12-23 091939.png)
+![Postman Test ](screenshots/postman_results.png) 
+
+![Terminal and structure](screenshots/Снимок экрана 2026-12-23 090957.png)
+![Screenshot 2](screenshots/Снимок экрана 2026-12-23 091819.png)
+
+
+![Screenshot 3](screenshots/Снимок экрана 2026-12-23 091939.png)
 
 ## Summary
 The project demonstrates CRUD, separation of responsibilities, JSON responses and error handling. 
